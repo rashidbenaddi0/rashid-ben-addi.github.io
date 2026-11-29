@@ -215,3 +215,28 @@ footer{background:#0b090a;border-top:1px solid var(--line)}
 .about-page .bio-links a,.excerpt-card a,.press-card a{border-color:#8c4051;color:#e8cbd1}
 .about-page .reading-top{border-color:var(--line)}
 @media(max-width:850px){nav{background:#100d0f;border-color:var(--line)}}
+
+
+/* Slightly lighter burgundy accent, keeping the dark atmosphere */
+:root{--red:#a04458}
+nav a:hover,.text-link:hover,h1 em,h2 em,.eyebrow,.section-kicker,.work-type{color:#b65a6d}
+.eyebrow span{background:#a04458}
+.book-back{background:#7b293d}
+.hero-stamp{border-color:#a04458;color:#d08b98}
+.manifesto .section-kicker{color:#d08b98}
+.books-section,.press-section{background:#1d1519}
+.cover,.cover-one,.cover-three{background:#421923;color:#f6eeee}
+.cover-two{background:#302024;color:#f6eeee}
+.cover-one:after,.cover-three:after,.cover-lines,.cover-two:after{border-color:#a45b6b}
+.window-shape{border-color:#b47783;box-shadow:inset 0 0 0 10px #302024,inset 0 0 0 11px #b47783}
+.bird-shape{color:#d19aa4}
+.work-info a,.article-card a,.articles-archive-link a{color:#ead5d9;border-color:#a04458}
+.cinema-inner .section-kicker{color:#d08b98}
+.button-light{background:#96394e;color:#fff}
+.quote-card span,.story-number{color:#d08b98}
+.contact-section{background:#7d293d;color:#fff4f5}
+.contact-section .section-kicker,.contact-section h2 em{color:#f0c2ca}
+.contact-section>p:not(.section-kicker){color:#f0dce0}
+.contact-links a{border-color:#d7a0ab;color:#fff}
+.edit-note{color:#f0c2ca}
+.about-page .bio-links a,.excerpt-card a,.press-card a{border-color:#a65a6b;color:#edcbd2}
