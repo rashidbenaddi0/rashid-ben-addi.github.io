@@ -299,3 +299,23 @@ nav a:hover,.text-link:hover,h1 em,h2 em,.eyebrow,.section-kicker,.work-type{col
     aspect-ratio:auto !important;
   }
 }
+
+
+/* Keep the English The Escape cover at its original portrait ratio */
+.cover-pair figure:nth-child(2) img[alt="غلاف The Escape بالإنجليزية"]{
+  display:block;
+  width:100%;
+  max-width:100%;
+  height:auto !important;
+  aspect-ratio:auto !important;
+  object-fit:contain !important;
+  object-position:center;
+  padding:0 !important;
+  background:transparent;
+}
+@media(max-width:850px){
+  .cover-pair figure:nth-child(2) img[alt="غلاف The Escape بالإنجليزية"]{
+    height:auto !important;
+    aspect-ratio:auto !important;
+  }
+}
