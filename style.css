@@ -149,3 +149,69 @@ h1 em,h2 em,.eyebrow,.section-kicker,.work-type,
 @media(prefers-color-scheme:dark){
   /* The author's requested black-and-white palette stays light and consistent. */
 }
+
+
+/* Black and deep burgundy editorial theme — reversible palette override */
+:root{
+  --ink:#eee8e8;
+  --paper:#100d0f;
+  --cream:#1b1518;
+  --red:#7b1e30;
+  --muted:#a69a9d;
+  --line:rgba(238,232,232,.17);
+}
+html,body{background:#100d0f;color:#eee8e8}
+.topbar,nav{background-color:#100d0f}
+.topbar{background:rgba(16,13,15,.96);border-color:var(--line)}
+.brand span,.muted,.disclaimer,.section-side-note,footer p,footer .back-top{color:#a69a9d}
+nav a:hover,.text-link:hover,h1 em,h2 em,.eyebrow,.section-kicker,.work-type{color:#a63b50}
+.eyebrow span{background:#7b1e30}
+.nav-contact{border-color:#8b5260}
+.hero{background:#100d0f}
+.circle-one{border-color:rgba(123,30,48,.55)}
+.circle-two{border-color:rgba(166,59,80,.42)}
+.book-back{background:#651827}
+.book-front{background:#171215;color:#f2e9e9;border-color:#9b5361}
+.book-front:before{border-color:#9b536155}
+.hero-stamp{border-color:#8b3447;color:#c47b89}
+.manifesto{background:#1b1518;color:#f2eaea}
+.manifesto .section-kicker{color:#c47b89}
+.manifesto-note{color:#c2b4b7}
+.section,.writing-section,.stories-section,.articles-section{background:#100d0f}
+.about-copy p:not(.large-copy),.work-info p:not(.work-type),.article-card p,.excerpt-source,.press-card p:not(.work-type),.press-note{color:#b8aaad}
+.books-section,.press-section{background:#191215}
+.book-grid .work-card{color:#eee8e8}
+.cover,.cover-one,.cover-three{background:#35151d;color:#f3e9e9}
+.cover-two{background:#261b1e;color:#f3e9e9}
+.cover-one:after,.cover-three:after,.cover-lines,.cover-two:after{border-color:#8c4655}
+.window-shape{border-color:#9c6570;box-shadow:inset 0 0 0 10px #261b1e,inset 0 0 0 11px #9c6570}
+.bird-shape{color:#c18a94}
+.work-info h3,.article-card h3,.press-card h3,.story-card h3{color:#f0e8e9}
+.work-info a,.article-card a,.articles-archive-link a{color:#e0cbd0;border-color:#854052}
+.disclaimer{color:#a69a9d}
+.cinema-section{background:#080708;color:#eee8e8}
+.cinema-inner .section-kicker{color:#bd6879}
+.cinema-copy p:not(.large-copy){color:#b8aaad}
+.button-light{background:#7b1e30;color:#fff}
+.button-outline{border-color:#9a6873;color:#f1e8e9}
+.film-strip{border-color:#ffffff20;color:#9b8d90}
+.quote-card,.excerpt-card,.press-card,.story-card{background:#191316;border-color:rgba(238,232,232,.16);color:#eee8e8}
+.quote-card p,.excerpt-card blockquote{color:#eee4e6}
+.quote-card span,.story-number{color:#bd6879}
+.quote-card small{color:#a69a9d}
+.contact-section{background:#641827;color:#f7eeee}
+.contact-section .section-kicker,.contact-section h2 em{color:#e0a6b0}
+.contact-section>p:not(.section-kicker){color:#ead4d8}
+.contact-links a{border-color:#d2a0aa;color:#fff}
+.edit-note{color:#e1b7bf}
+footer{background:#0b090a;border-top:1px solid var(--line)}
+.original-cover{background:#171215}
+.cover-pair img{background:#241b1e}
+.story-card{border-color:var(--line)}
+.story-card p{color:#c6b9bc}
+.about-page{color:#eee8e8}
+.about-page p,.about-page li{color:#c5b8bb}
+.about-page .bio-lead{color:#f0e8e9}
+.about-page .bio-links a,.excerpt-card a,.press-card a{border-color:#8c4051;color:#e8cbd1}
+.about-page .reading-top{border-color:var(--line)}
+@media(max-width:850px){nav{background:#100d0f;border-color:var(--line)}}
