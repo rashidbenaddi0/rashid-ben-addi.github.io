@@ -279,3 +279,23 @@ nav a:hover,.text-link:hover,h1 em,h2 em,.eyebrow,.section-kicker,.work-type{col
 .contact-links a{border-color:#b87878;color:#fff}
 .edit-note{color:#e2b0b0}
 .about-page .bio-links a,.excerpt-card a,.press-card a{border-color:#620101;color:#d9aaaa}
+
+
+/* Preserve the uploaded Arabic Al-Huroob cover's native proportions */
+.cover-pair figure:first-child img[alt="غلاف رواية الهروب بالعربية"]{
+  display:block;
+  width:100%;
+  max-width:100%;
+  height:auto !important;
+  aspect-ratio:auto !important;
+  object-fit:unset !important;
+  object-position:center;
+  padding:0 !important;
+  background:transparent;
+}
+@media(max-width:850px){
+  .cover-pair figure:first-child img[alt="غلاف رواية الهروب بالعربية"]{
+    height:auto !important;
+    aspect-ratio:auto !important;
+  }
+}
