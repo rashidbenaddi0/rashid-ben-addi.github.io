@@ -319,3 +319,12 @@ nav a:hover,.text-link:hover,h1 em,h2 em,.eyebrow,.section-kicker,.work-type{col
     aspect-ratio:auto !important;
   }
 }
+
+
+/* Author portrait beside the site name */
+.topbar .brand{flex-direction:row;align-items:center;gap:12px}
+.brand-copy{display:flex;flex-direction:column;font-family:inherit;font-size:inherit;font-weight:inherit;letter-spacing:normal;color:inherit;margin:0}
+.brand .brand-name{font-family:'Amiri',serif;font-weight:700;font-size:25px;line-height:1.05;letter-spacing:normal}
+.brand .brand-role{font-family:'Cairo',sans-serif;font-size:10px;font-weight:500;letter-spacing:2px;color:var(--muted);margin-top:7px}
+.author-avatar{display:block;width:48px;height:48px;flex:0 0 48px;object-fit:cover;object-position:center 38%;border-radius:50%;border:1px solid var(--red)}
+@media(max-width:850px){.topbar .brand{gap:9px}.brand .brand-name{font-size:22px}.author-avatar{width:42px;height:42px;flex-basis:42px}}
