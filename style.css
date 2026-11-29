@@ -328,3 +328,7 @@ nav a:hover,.text-link:hover,h1 em,h2 em,.eyebrow,.section-kicker,.work-type{col
 .brand .brand-role{font-family:'Cairo',sans-serif;font-size:10px;font-weight:500;letter-spacing:2px;color:var(--muted);margin-top:7px}
 .author-avatar{display:block;width:48px;height:48px;flex:0 0 48px;object-fit:cover;object-position:center 38%;border-radius:50%;border:1px solid var(--red)}
 @media(max-width:850px){.topbar .brand{gap:9px}.brand .brand-name{font-size:22px}.author-avatar{width:42px;height:42px;flex-basis:42px}}
+
+
+/* Bring the single-book cover closer to the neighboring cover pairs */
+@media(min-width:851px){.original-cover{position:relative;left:40px}}
