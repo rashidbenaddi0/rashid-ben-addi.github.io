@@ -259,3 +259,23 @@ nav a:hover,.text-link:hover,h1 em,h2 em,.eyebrow,.section-kicker,.work-type{col
     aspect-ratio:2 / 3;
   }
 }
+
+
+/* Exact crimson sampled from the Arabic cover of "Bؤس وغضب" */
+:root{--red:#620101}
+nav a:hover,.text-link:hover,h1 em,h2 em,.eyebrow,.section-kicker,.work-type{color:#7a0808}
+.eyebrow span{background:#620101}
+.book-back{background:#620101}
+.hero-stamp{border-color:#620101;color:#a32626}
+.manifesto .section-kicker{color:#a32626}
+.books-section .work-type,.work-info .work-type{color:#a32626}
+.work-info a,.article-card a,.articles-archive-link a{border-color:#620101}
+.cinema-inner .section-kicker{color:#a32626}
+.button-light{background:#620101;color:#fff}
+.quote-card span,.story-number{color:#a32626}
+.contact-section{background:#620101;color:#fff}
+.contact-section .section-kicker,.contact-section h2 em{color:#e2b0b0}
+.contact-section>p:not(.section-kicker){color:#f0dddd}
+.contact-links a{border-color:#b87878;color:#fff}
+.edit-note{color:#e2b0b0}
+.about-page .bio-links a,.excerpt-card a,.press-card a{border-color:#620101;color:#d9aaaa}
