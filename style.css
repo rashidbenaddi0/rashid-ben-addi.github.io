@@ -416,3 +416,9 @@ strong,b{font-size:.97em}
   .photos-page .photo-grid figure{padding:10px}
   .photos-page .photo-grid img{max-height:68vh}
 }
+
+
+/* Stacked purchase and reading links for each book */
+.book-links{display:flex;flex-direction:column;align-items:flex-start;gap:7px;margin-top:8px}
+.book-links a{margin-top:0!important}
+@media(max-width:520px){.book-links{gap:6px}.book-links a{font-size:10px}}
